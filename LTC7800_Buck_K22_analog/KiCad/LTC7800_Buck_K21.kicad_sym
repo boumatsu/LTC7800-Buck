@@ -1,0 +1,558 @@
+(kicad_symbol_lib (version 20251024) (generator "kicad_symbol_editor") (generator_version "10.0")
+(symbol "LTC7800" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "LTC7800" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_3x4mm_P0.5mm_EP1.65x2.65mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "${KIPRJMOD}/../Datenblaetter/Q01_ADI_LTC7800_Datenblatt_RevF.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "60V Low IQ Synchronous Step-Down Controller, 320kHz to 2.25MHz, QFN-20 (UDC)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "ki_keywords" "synchronous buck controller" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "ki_fp_filters" "QFN*1EP*3x4mm*P0.5mm*" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "LTC7800_0_1" (rectangle (start -20.32 40.64) (end 20.32 -60.96) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "LTC7800_1_1" (pin input line (at -22.86 30.48 0) (length 2.54) (name "RUN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -22.86 12.7 0) (length 2.54) (name "FREQ" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27)))))
+(pin input line (at -22.86 0 0) (length 2.54) (name "ILIM" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27)))))
+(pin input line (at -22.86 -25.4 0) (length 2.54) (name "PLLIN/MODE" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin input line (at -22.86 -33.02 0) (length 2.54) (name "TRACK/SS" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -22.86 -38.1 0) (length 2.54) (name "ITH" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -10.16 43.18 270) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 0 43.18 270) (length 2.54) (name "EXTVCC" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))
+(pin power_out line (at 10.16 43.18 270) (length 2.54) (name "INTVCC" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))
+(pin output line (at 22.86 33.02 180) (length 2.54) (name "TG" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))
+(pin passive line (at 22.86 22.86 180) (length 2.54) (name "BOOST" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))
+(pin passive line (at 22.86 10.16 180) (length 2.54) (name "SW" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))
+(pin output line (at 22.86 -5.08 180) (length 2.54) (name "BG" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))
+(pin input line (at 22.86 -25.4 180) (length 2.54) (name "SENSE+" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin input line (at 22.86 -38.1 180) (length 2.54) (name "SENSE−" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin input line (at 22.86 -45.72 180) (length 2.54) (name "VFB" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin open_collector line (at 22.86 -53.34 180) (length 2.54) (name "PGOOD" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -10.16 -63.5 90) (length 2.54) (name "SGND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -5.08 -63.5 90) (length 2.54) (name "SGND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 0 -63.5 90) (length 2.54) (name "SGND (Pad)" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 12.7 -63.5 90) (length 2.54) (name "PGND" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27))))))
+(embedded_fonts no))
+(symbol "NMOS_1S_2S_3S_4G_5D" (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "Q" (at 5.08 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "NMOS_1S_2S_3S_4G_5D" (at 5.08 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "N-channel MOSFET, pins 1/2/3 = source (stacked), 4 = gate, 5 = drain (LFPAK56, SO-8FL)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "ki_keywords" "N-Channel MOSFET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "ki_fp_filters" "LFPAK56* *SO?8FL*" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "NMOS_1S_2S_3S_4G_5D_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "NMOS_1S_2S_3S_4G_5D_1_1"
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(hide yes)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(hide yes)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+(symbol "PMEG045V100EPD" (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "D" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PMEG045V100EPD" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:Nexperia_CFP15_SOT-1289" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "${KIPRJMOD}/../Datenblaetter/PMEG045V100EPD.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "45 V, 10 A Schottky rectifier, pins 1/2 = anode (stacked), 3 = cathode, CFP15 (SOT1289)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "ki_keywords" "schottky diode" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "ki_fp_filters" "*CFP15*SOT?1289*" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "PMEG045V100EPD_0_1" (polyline (pts (xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 1.27 0) (xy -1.27 0)) (stroke (width 0) (type default)) (fill (type none))))
+(symbol "PMEG045V100EPD_1_1" (pin passive line (at 3.81 0 180) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 3.81 0 180) (length 2.54) (hide yes) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -3.81 0 0) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))))
+(embedded_fonts no))
+(symbol "PMOS_1G_2D_3S" (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "Q" (at 5.08 1.27 0) (effects (font (size 1.27 1.27)))) (property "Value" "PMOS_1G_2D_3S" (at 5.08 -1.27 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "P-channel MOSFET, 1 = gate, 2 = drain (tab), 3 = source, TO-252" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "P-Channel MOSFET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "TO?252*" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "PMOS_1G_2D_3S_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.921 -0.381) (xy 3.683 -0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+(symbol "PMOS_1G_2D_3S_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+(embedded_fonts no))
+(symbol "BCM857BS" (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BCM857BS" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "Matched PNP/PNP pair, SOT-363. 1 = E1, 2 = B1, 3 = C2, 4 = E2, 5 = B2, 6 = C1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "ki_keywords" "matched pair current mirror PNP" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "ki_fp_filters" "SOT?363*" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "BCM857BS_0_1" (rectangle (start -10.16 7.62) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "BCM857BS_1_1" (polyline (pts (xy -5.08 2.54) (xy -5.08 -2.54)) (stroke (width 0.508) (type default)) (fill (type none))) (polyline (pts (xy -7.62 7.62) (xy -7.62 2.54) (xy -5.08 1.016)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -7.62 -7.62) (xy -7.62 -2.54) (xy -5.08 -1.016)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -5.08 0) (xy -2.54 0) (xy -2.54 -7.62)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -5.25 1.12) (xy -6.45 1.27) (xy -5.95 2.12) (xy -5.25 1.12)) (stroke (width 0.127) (type default)) (fill (type outline))) (polyline (pts (xy 5.08 2.54) (xy 5.08 -2.54)) (stroke (width 0.508) (type default)) (fill (type none))) (polyline (pts (xy 7.62 7.62) (xy 7.62 2.54) (xy 5.08 1.016)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 7.62 -7.62) (xy 7.62 -2.54) (xy 5.08 -1.016)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 5.08 0) (xy 2.54 0) (xy 2.54 -7.62)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 5.25 1.12) (xy 6.45 1.27) (xy 5.95 2.12) (xy 5.25 1.12)) (stroke (width 0.127) (type default)) (fill (type outline))) (pin passive line (at -7.62 10.16 270) (length 2.54) (name "E1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin passive line (at 7.62 10.16 270) (length 2.54) (name "E2" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -7.62 -10.16 90) (length 2.54) (name "C1" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin input line (at -2.54 -10.16 90) (length 2.54) (name "B1" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin input line (at 2.54 -10.16 90) (length 2.54) (name "B2" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin passive line (at 7.62 -10.16 90) (length 2.54) (name "C2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))))
+(embedded_fonts no))
+)

@@ -1,0 +1,21 @@
+# KiCad: lokale Dateien und Sicherungen
+*.kicad_prl
+*-backups/
+*.lck
+~*.lck
+_autosave-*
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+# Windows, macOS
+desktop.ini
+Thumbs.db
+.DS_Store
+# Dateien aus den Zusatz-ZIPs: nicht öffentlich hochladen (Lizenz)
+**/Datenblaetter/
+**/575-4.stp
+**/5754.kicad_mod
+**/NTMFS5H610NLT1G.stp
+**/LM74800QDRRRQ1.stp
+**/Nexperia_SOT1289.step

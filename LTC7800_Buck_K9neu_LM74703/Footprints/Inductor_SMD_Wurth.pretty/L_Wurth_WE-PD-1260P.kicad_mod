@@ -1,0 +1,214 @@
+(footprint "L_Wurth_WE-PD-1260P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Power Inductor Shielded, body 12x12x6mm, https://www.we-online.com/en/components/products/WE-PD#/articles/WE-PD-1260-PERFORMANCE")
+	(tags "SMT")
+	(property "Reference" "REF**"
+		(at 0 -7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4d127eab-cc77-4623-a6ae-f803f061a4a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Wurth_WE-PD-1260P"
+		(at 0 7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c211fdb-31f8-4c15-9e13-8b19d804de64")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0203a2dd-0dff-46e6-8329-d2aefa7b7e2e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf295cd8-ddae-40f4-a4f8-1bd2d89faa85")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Field0" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "260fd712-091f-4bec-bd15-b9f7002407ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.11 6.11)
+		(end -6.11 2.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f38b218-aabb-4429-b067-d34250bc6448")
+	)
+	(fp_line
+		(start -6.11 6.11)
+		(end 6.11 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bcb30c8f-22a0-48ae-a20c-5a41033a612a")
+	)
+	(fp_line
+		(start 0 -6.11)
+		(end 6.11 -6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fb71219f-ddfd-46f9-8b3a-d6be4b2168be")
+	)
+	(fp_line
+		(start 6.11 -6.11)
+		(end 6.11 -2.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aacc2870-a208-451b-bc39-e241ce714183")
+	)
+	(fp_line
+		(start 6.11 2.96)
+		(end 6.11 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "01c4683c-48c9-4de8-af09-cb121ff9020c")
+	)
+	(fp_rect
+		(start -6.65 -6.25)
+		(end 6.65 6.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "75e6ed49-d056-477a-96e7-2056e7d1b37b")
+	)
+	(fp_line
+		(start -6 6)
+		(end -6 -3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a8502fbc-8016-4503-bdc4-294dd668b740")
+	)
+	(fp_line
+		(start -6 6)
+		(end 6 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fdd20212-2fac-436e-91b2-c11e748d6924")
+	)
+	(fp_line
+		(start -3 -6)
+		(end -6 -3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2e37668d-a347-4636-aa06-2a31a4014126")
+	)
+	(fp_line
+		(start 6 -6)
+		(end -3 -6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6c60bbbb-63c8-4d84-9ccc-21bd42d2a68d")
+	)
+	(fp_line
+		(start 6 6)
+		(end 6 -6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "414c4979-b373-46c4-92fe-f6804d181d41")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7a750977-7190-4c2a-a5af-6edb6ecedf0e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.95 0)
+		(size 2.9 5.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ff3616c0-59b6-42f0-b884-1dc7c7650ede")
+	)
+	(pad "2" smd rect
+		(at 4.95 0)
+		(size 2.9 5.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "39231ff4-5dba-4d40-850b-356f4b995a12")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../3D-Modelle/L_Wurth_WE-PD-1260P.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

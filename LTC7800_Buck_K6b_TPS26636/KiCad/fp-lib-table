@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Inductor_SMD_Wurth") (type "KiCad") (uri "${KIPRJMOD}/../Footprints/Inductor_SMD_Wurth.pretty") (options "") (descr "Wuerth L1 und L2"))
+	(lib (name "LTC7800_Buck") (type "KiCad") (uri "${KIPRJMOD}/../Footprints/LTC7800_Buck.pretty") (options "") (descr "Projekt-Footprints Keystone 575-4 und Nexperia SOT1289 mit 3D-Modell"))
+)
