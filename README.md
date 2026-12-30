@@ -38,7 +38,7 @@ Einige Dateien dürfen laut Lizenz nicht öffentlich weitergegeben werden:
 | `Zusatzdateien_KiCad.zip` | Footprint der Buchsen J1 bis J4 (Keystone 575-4), 3D-Modelle von J1 bis J4, Q1, Q2, D7, D8 und U2 (K21) | **ja**, ohne den Footprint fehlen J1 bis J4 im Layout |
 | `Zusatzdateien_Datenblaetter.zip` | Datenblätter, die in den Schaltplänen verknüpft sind | praktisch |
 
-Links zu allen Bauteilen samt Datenblatt stehen in `Dokumente/Bauteil_Links_Mouser_DigiKey.csv`. Bitte die Zusatzdateien nicht in dieses Repository hochladen, `.gitignore` verhindert es.
+Links zu den Bauteilen bei Mouser und DigiKey stehen in `Dokumente/Bauteil_Links_Mouser_DigiKey.csv`, dort findet man auch die Datenblätter. Bitte die Zusatzdateien nicht in dieses Repository hochladen, `.gitignore` verhindert es.
 
 ## Vorgaben für die Platine
 - höchstens 116,8 x 61 mm, 4 Lagen bevorzugt, 6 möglich
